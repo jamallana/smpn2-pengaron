@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SMP NEGERI 2 PENGARON</string>
+    <string name="title_activity_main">SMP NEGERI 2 PENGARON</string>
+    <string name="package_name">id.sch.smpn2pengaron.absensi</string>
+    <string name="custom_url_scheme">id.sch.smpn2pengaron.absensi</string>
+</resources>

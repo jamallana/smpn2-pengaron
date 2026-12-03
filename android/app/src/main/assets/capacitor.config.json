@@ -1,0 +1,24 @@
+{
+	"appId": "id.sch.smpn2pengaron.absensi",
+	"appName": "SMP NEGERI 2 PENGARON",
+	"webDir": "www",
+	"bundledWebRuntime": false,
+	"android": {
+		"allowMixedContent": true,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false
+	},
+	"plugins": {
+		"Camera": {
+			"permissions": [
+				"camera",
+				"photos"
+			]
+		},
+		"Filesystem": {
+			"permissions": [
+				"publicStorage"
+			]
+		}
+	}
+}
